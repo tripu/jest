@@ -21,7 +21,7 @@
     "@types/react": "*",
     "@types/react-is": "^16.7.1",
     "@types/react-test-renderer": "*",
-    "immutable": "4.0.0-rc.9",
+    "immutable": "4.3.8",
     "jest-util": "^26.6.0",
     "react": "*",
     "react-dom": "*",
